@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR4j0081/SBCK/v1/markers/10
 seq: 10
 markers:
-  front:
+  body:
   - {type: 'kr:newline', offset: 0, content: '
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl1}
@@ -39,28 +39,27 @@ markers:
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl9}
   - {type: line-break, offset: 177, content: '', id: KR4j0081_SBCK_010-1a08}
-  body:
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: 'kr:newline', offset: 201, content: '
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl1}
-  - {type: line-break, offset: 0, content: '', id: KR4j0081_SBCK_010-1a09}
-  - {type: indent, offset: 0, content: 　, id: KR4j0081_SBCK_010-bkkind1}
-  - {type: 'kr:newline', offset: 21, content: '
+  - {type: line-break, offset: 201, content: '', id: KR4j0081_SBCK_010-1a09}
+  - {type: indent, offset: 201, content: 　, id: KR4j0081_SBCK_010-bkkind1}
+  - {type: 'kr:newline', offset: 222, content: '
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl2}
-  - {type: line-break, offset: 21, content: '', id: KR4j0081_SBCK_010-1a10}
-  - {type: indent, offset: 21, content: 　, id: KR4j0081_SBCK_010-bkkind2}
-  - {type: indent, offset: 31, content: 　, id: KR4j0081_SBCK_010-bkkind3}
-  - {type: 'kr:newline', offset: 33, content: '
+  - {type: line-break, offset: 222, content: '', id: KR4j0081_SBCK_010-1a10}
+  - {type: indent, offset: 222, content: 　, id: KR4j0081_SBCK_010-bkkind2}
+  - {type: indent, offset: 232, content: 　, id: KR4j0081_SBCK_010-bkkind3}
+  - {type: 'kr:newline', offset: 234, content: '
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl3}
-  - {type: page-break, offset: 33, content: '', id: KR4j0081_SBCK_010-1b}
-  - {type: 'kr:newline', offset: 33, content: '
+  - {type: page-break, offset: 234, content: '', id: KR4j0081_SBCK_010-1b}
+  - {type: 'kr:newline', offset: 234, content: '
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl4}
-  - {type: page-break, offset: 33, content: '', id: KR4j0081_SBCK_010-1b}
-  - {type: 'kr:newline', offset: 33, content: '
+  - {type: page-break, offset: 234, content: '', id: KR4j0081_SBCK_010-1b}
+  - {type: 'kr:newline', offset: 234, content: '
 
       ', id: KR4j0081_SBCK_010-bkkkrnewl5}
   back: []
-hash: sha256:670a4fe61ec18120a4af35fb6fcad6bced11ef0a1cc31906b195262ebe3cabc4
+hash: sha256:6c6f687f255305a80f3397b0cd718911d1af4a061a963e40de6ae5ffc65922c6
